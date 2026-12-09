@@ -539,3 +539,112 @@ h1, h2, h3, h4, .brand-name { font-family: Inter, ui-sans-serif, system-ui, sans
 .contact-section { position: relative; overflow: hidden; }.contact-circuit { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .32; fill: none; stroke: var(--blue); stroke-width: 1; stroke-dasharray: 3 9; pointer-events: none; }.contact-panel { position: relative; z-index: 1; }
 @media (max-width: 60rem), (prefers-reduced-motion: reduce) { .pcb-canvas { transform: none; opacity: .48; } .hero-circuitry, .section-blueprint-art { transform: none; } .scroll-circuit { left: .4rem; opacity: .45; } .timeline-signal, .skill-network { display: none; } .skill-category-card, .project-card, .credential-card, .company-overview-card, .experience-card, .hero-module { transform: none; } }
 @media (max-width: 48rem) { .section-blueprint-art, .academic-drawing, .project-stage-grid { opacity: .16; } .scroll-circuit { display: none; } .contact-circuit { opacity: .18; } }
+
+/* ==========================================================================
+   HERO BACKGROUND - PRESET 1: SUBTLE CYBER PCB TRACES
+   ========================================================================== */
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 8rem 0 6rem 0;
+  
+  /* Deep dark cyber navy gradient */
+  background: 
+    radial-gradient(circle at 50% 50%, rgba(11, 25, 44, 0.5) 0%, #060b14 100%),
+    radial-gradient(circle at 15% 20%, rgba(34, 211, 238, 0.05) 0%, transparent 45%),
+    radial-gradient(circle at 85% 75%, rgba(52, 211, 153, 0.05) 0%, transparent 50%),
+    #070d19;
+  z-index: 1;
+}
+
+/* Subtle underlying technical grid */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: 
+    linear-gradient(rgba(34, 211, 238, 0.015) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(34, 211, 238, 0.015) 1px, transparent 1px);
+  background-size: 40px 40px;
+  mask-image: radial-gradient(circle at 50% 50%, transparent 20%, black 85%);
+  -webkit-mask-image: radial-gradient(circle at 50% 50%, transparent 20%, black 85%);
+  opacity: 0.85;
+  pointer-events: none;
+  z-index: -2;
+}
+
+/* Enhancing SVG Circuitry Lines */
+.hero-circuitry {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.45;
+  pointer-events: none;
+  z-index: -1;
+  transition: opacity 0.3s ease;
+}
+
+/* Copper / Cyan Circuit Traces */
+.circuit-line {
+  fill: none;
+  stroke: rgba(34, 211, 238, 0.28);
+  stroke-width: 1.5px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  filter: drop-shadow(0 0 1px rgba(34, 211, 238, 0.3));
+}
+
+.circuit-line--secondary {
+  stroke: rgba(52, 211, 153, 0.22);
+}
+
+/* Glowing PCB Via Nodes & Test Points */
+.circuit-node {
+  fill: #070d19;
+  stroke: #22d3ee;
+  stroke-width: 1.5px;
+  filter: drop-shadow(0 0 4px rgba(34, 211, 238, 0.7));
+}
+
+/* Glowing Signal Pulses */
+.signal-pulse {
+  fill: #22d3ee;
+  filter: drop-shadow(0 0 6px #22d3ee);
+}
+
+.signal-pulse--green {
+  fill: #34d399;
+  filter: drop-shadow(0 0 6px #34d399);
+}
+
+/* Micro Via Arrays & SMT Accents */
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: 
+    radial-gradient(circle, rgba(34, 211, 238, 0.2) 1px, transparent 1px),
+    radial-gradient(circle, rgba(52, 211, 153, 0.15) 1px, transparent 1px);
+  background-size: 80px 80px, 120px 120px;
+  background-position: 20px 20px, 60px 40px;
+  mask-image: radial-gradient(circle at 50% 50%, transparent 30%, black 90%);
+  -webkit-mask-image: radial-gradient(circle at 50% 50%, transparent 30%, black 90%);
+  opacity: 0.35;
+  pointer-events: none;
+  z-index: -2;
+}
+
+/* Smooth Glow Pulse Animation */
+@keyframes pulseGlow {
+  0%, 100% { opacity: 0.35; }
+  50% { opacity: 0.55; }
+}
+
+.hero-circuitry {
+  animation: pulseGlow 8s ease-in-out infinite;
+}
