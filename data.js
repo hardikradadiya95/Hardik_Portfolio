@@ -2,7 +2,7 @@
 const portfolioData = {
   "settings": {
     "publicMode": true,
-    "featuredProjectLimit": 3,
+    "featuredProjectLimit": 2,
     "profileImage": "assets/images/profile.webp",
     "companyLogos": {
       "swarmBiotactics": "assets/images/logos/swarm-biotactics.jpg",
@@ -207,7 +207,8 @@ const portfolioData = {
       "modulePcb": "PCB Design",
       "moduleEmbedded": "Embedded Systems",
       "modulePower": "Power Electronics",
-      "moduleValidation": "Hardware Validation"
+      "moduleValidation": "Hardware Validation",
+      "openCaseStudy": "Open full case study"
     },
     "hero": {
       "kicker": "Hardware and embedded systems",
@@ -556,7 +557,7 @@ const portfolioData = {
           "PicoScope"
         ],
         "repository": "",
-        "featured": true,
+        "featured": false,
         "detailPage": "projects/cockpit-switch-panel.html"
       },
       {
@@ -909,7 +910,8 @@ const portfolioData = {
       "modulePcb": "PCB-Design",
       "moduleEmbedded": "Embedded Systems",
       "modulePower": "Leistungselektronik",
-      "moduleValidation": "Hardwarevalidierung"
+      "moduleValidation": "Hardwarevalidierung",
+      "openCaseStudy": "Fallstudie öffnen"
     },
     "hero": {
       "kicker": "Hardware und Embedded Systems",
@@ -1258,7 +1260,7 @@ const portfolioData = {
           "PicoScope"
         ],
         "repository": "",
-        "featured": true,
+        "featured": false,
         "detailPage": "projects/cockpit-switch-panel.html#de"
       },
       {
