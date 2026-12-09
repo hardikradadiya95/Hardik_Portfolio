@@ -23,7 +23,7 @@ All content is centrally managed in [data.js](./data.js). English and German ver
 
 ### Profile and company images
 
-- Add the portrait as [assets/images/profile.png](./assets/images/profile.png).
+- Add the portrait as [assets/images/profile.webp](./assets/images/profile.webp).
 - The site displays initials until that file successfully loads; it will not show a broken image icon.
 - Configure company logo paths and official links in `settings.companyLogos` and `settings.companyWebsites`.
 - Configure university logo paths and official links in `settings.universityLogos` and `settings.universityWebsites`.
@@ -78,3 +78,6 @@ The project uses relative paths, so no GitHub Pages build configuration is requi
    |- images/            # Portrait, logos, project images
    `- documents/         # English and German CV PDFs
 ```
+
+## Update notes
+Copy files into existing repository; preserve .git. Add actual CV PDFs at assets/documents/CV_English.pdf and CV_German.pdf. Add only approved project images and list paths in both language project entries in data.js. Standalone project pages are bilingual static pages; update them too when editing project content. Review all remaining original claims before publication.

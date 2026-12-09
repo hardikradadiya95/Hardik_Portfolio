@@ -237,6 +237,7 @@
           <h3>${escapeHTML(project.title)}</h3>
           ${project.description ? `<p class="project-card__description">${escapeHTML(project.description)}</p>` : ""}
           ${project.technologies?.length ? `<ul class="tag-list">${project.technologies.map((item) => `<li>${escapeHTML(item)}</li>`).join("")}</ul>` : ""}
+          ${project.detailPage ? `<p><a class="project-repository" href="${escapeHTML(project.detailPage)}">${escapeHTML(labels.viewDetails)} →</a></p>` : ""}
           ${details ? `<details><summary><span data-closed="${escapeHTML(labels.viewDetails)}" data-open="${escapeHTML(labels.hideDetails)}">${escapeHTML(labels.viewDetails)}</span></summary>
             <div class="project-card__details">${details}${repository}</div></details>` : repository}
         </div>

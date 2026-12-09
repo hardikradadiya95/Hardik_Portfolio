@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hardikradadiya95.github.io/Hardik_Portfolio/sitemap.xml
