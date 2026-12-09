@@ -648,3 +648,143 @@ h1, h2, h3, h4, .brand-name { font-family: Inter, ui-sans-serif, system-ui, sans
 .hero-circuitry {
   animation: pulseGlow 8s ease-in-out infinite;
 }
+
+/* ==========================================================================
+   MOBILE & IPHONE SAFARI RESPONSIVE FIXES
+   ========================================================================== */
+html {
+  overflow-x: hidden;
+  -webkit-text-size-adjust: 100%;
+}
+
+.site-header {
+  -webkit-backdrop-filter: blur(14px);
+  padding-inline: env(safe-area-inset-left) env(safe-area-inset-right);
+}
+
+[data-theme="light"] .hero {
+  background:
+    radial-gradient(circle at 74% 32%, rgba(7, 137, 173, 0.1), transparent 34%),
+    radial-gradient(circle at 16% 78%, rgba(7, 139, 104, 0.07), transparent 30%),
+    var(--navy-950);
+}
+
+@media (max-width: 60rem) {
+  .primary-nav {
+    max-height: calc(100dvh - var(--header-height));
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    box-shadow: var(--shadow);
+  }
+  .primary-nav a {
+    min-height: 2.75rem;
+    display: flex;
+    align-items: center;
+  }
+  .menu-toggle,
+  .theme-toggle {
+    min-width: 2.5rem;
+    min-height: 2.5rem;
+  }
+  .lang-btn {
+    min-width: 2.1rem;
+    min-height: 2.1rem;
+  }
+  .hero {
+    min-height: auto;
+    padding: 3.25rem 0 2.75rem;
+  }
+  .hero-grid {
+    grid-template-columns: minmax(0, 1fr) 14.5rem;
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 48rem) {
+  .container {
+    width: min(calc(100% - 2rem), var(--max-width));
+  }
+  .hero {
+    min-height: auto;
+    padding: 2.5rem 0 2.5rem;
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+  }
+  .hero-copy {
+    max-width: 100%;
+  }
+  .hero h1 {
+    max-width: none;
+    font-size: clamp(2.1rem, 8.5vw, 2.85rem);
+    letter-spacing: -0.045em;
+    line-height: 1.08;
+  }
+  .hero-title {
+    font-size: 0.98rem;
+  }
+  .hero-introduction {
+    font-size: 0.98rem;
+  }
+  .hero-modules {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 100%;
+  }
+  .portrait-panel {
+    justify-self: center;
+    width: min(100%, 17.5rem);
+  }
+  .contact-panel::before {
+    position: static;
+    display: block;
+    margin-bottom: 0.5rem;
+  }
+}
+
+@media (max-width: 34rem) {
+  .container {
+    width: min(calc(100% - 1.5rem), var(--max-width));
+  }
+  .brand-name {
+    display: inline;
+    font-size: 0.82rem;
+  }
+  .nav-wrap {
+    gap: 0.5rem;
+  }
+  .hero {
+    padding: 2rem 0 2.25rem;
+  }
+  .hero h1 {
+    font-size: clamp(1.95rem, 9vw, 2.4rem);
+  }
+  .thesis-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+  .thesis-label {
+    width: auto;
+    min-height: auto;
+    grid-auto-flow: column;
+    justify-content: start;
+    gap: 0.6rem;
+    padding: 0.45rem 0.7rem;
+  }
+  .credential-card dl {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .filter-button {
+    min-height: 2.35rem;
+    padding: 0.42rem 0.75rem;
+  }
+  .cv-actions {
+    width: 100%;
+    min-width: 0;
+  }
+  .cv-actions .button,
+  .contact-actions .button {
+    width: 100%;
+  }
+}
