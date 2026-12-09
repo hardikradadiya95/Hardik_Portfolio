@@ -169,7 +169,7 @@ const portfolioData = {
       "noPublicProjects": "Public project case studies will be added once non-confidential details are approved.",
       "noPublicAcademicProjects": "Academic project case studies will be added when public details are available.",
       "noMatchingProjects": "No public projects match this filter.",
-      "thesisKicker": "Master's thesis",
+      "thesisKicker": "Master's thesis (Completed)",
       "thesisResearchObjective": "Research objective",
       "thesisBackground": "Technical background",
       "thesisMethodology": "Methodology",
@@ -177,8 +177,8 @@ const portfolioData = {
       "thesisOutputs": "Diagrams, graphs and results",
       "educationKicker": "Background",
       "educationTitle": "Education",
-      "certificationsKicker": "Focus areas",
-      "certificationsTitle": "Core Competencies",
+      "certificationsKicker": "Credentials",
+      "certificationsTitle": "Certifications",
       "languagesTitle": "Languages",
       "degree": "Degree",
       "university": "University",
@@ -247,8 +247,8 @@ const portfolioData = {
       ]
     },
     "about": [
-      "Hardware and embedded systems engineer with an automotive engineering foundation and hands-on industry experience across robotics, motorsport, and electric mobility. At SWARM Biotactics, BMRACETEC, and Tachyon Hyperloop, I have taken electronic boards from schematic capture and multilayer Altium layout through STM32 firmware bring-up and automated lab validation.",
-      "Currently completing my M.Sc. at RWTH Aachen University with a thesis on automotive ECU voltage stability and input power behavior, I am seeking a full-time hardware or embedded systems engineering role in Germany starting February 2027."
+      "Hardware Development Engineer and M.Sc. candidate at RWTH Aachen University with hands-on industry experience in 4- and 6-layer Altium PCB design, STM32 embedded systems, DC/DC power supplies, hardware validation, and Python-based test automation across robotics, motorsport, and electric mobility.",
+      "Having completed my Master's thesis on automotive ECU voltage stability and input power assessment (3.5–100 V), I am available for full-time hardware or embedded systems engineering roles in Germany starting February 2027."
     ],
     "careerOverview": [
       {
@@ -279,20 +279,21 @@ const portfolioData = {
         "role": "Student Assistant – Hardware Design Engineering",
         "dates": "August 2026 – Present",
         "logo": "",
-        "summary": "Electronic hardware design, IMU/MCU subsystem optimization, and Python-based automated sensor validation.",
+        "summary": "4-layer Altium PCB design, Python test automation (~60% manual effort reduction), and validation across 50+ embedded boards.",
         "responsibilities": [
-          "Architected and built an automated thermal test bench in Python to characterize IMU bias drift and noise across controlled temperature profiles.",
-          "Executed schematic revisions, multilayer PCB layout improvements, and power-rail decoupling updates for compact IMU/MCU sensor modules.",
-          "Developed and debugged STM32 embedded firmware routines for deterministic sensor data acquisition and calibration logging.",
-          "Collaborated directly with robotics, AI, and biology engineers to translate system-level payload constraints into verified hardware specifications."
+          "Designed and modified three 4-layer PCBs in Altium Designer across two embedded projects.",
+          "Automated hardware validation workflows in Python, reducing manual testing time by an estimated 60%.",
+          "Performed bring-up, debugging, and validation on 50+ boards, resolving GNSS and IMU communication issues.",
+          "Developed an automated IMU thermal characterization test bench to support firmware temperature compensation."
         ],
         "contributions": [],
         "technologies": [
           "Altium Designer",
+          "4-Layer PCB",
           "STM32",
           "Embedded C",
           "Python",
-          "STM32CubeIDE",
+          "GNSS / IMU",
           "Oscilloscope",
           "GitHub"
         ],
@@ -309,21 +310,21 @@ const portfolioData = {
         "role": "Working Student – Hardware Design Engineer",
         "dates": "March 2025 – December 2025",
         "logo": "",
-        "summary": "End-to-end custom PCB design, embedded firmware, and bench verification for harsh motorsport environments.",
+        "summary": "4- and 6-layer PCB design, 400 A Hall-effect current sensing, compact DC/DC supplies, and STM32 motorsport hardware.",
         "responsibilities": [
-          "Owned end-to-end schematic capture, PCB layout, and STM32 firmware development for a ruggedized racing cockpit switch panel.",
-          "Designed custom rotary-encoder control modules and ruggedized motorsport USB flash storage hardware with vibration-resistant interconnects.",
-          "Contributed to DC/DC power supply design and STM32 integration for a high-current sensing PCB.",
-          "Performed board bring-up, SPI/GPIO signal integrity checks, and fault debugging using PicoScope and bench power supplies."
+          "Designed four 4- and 6-layer Altium PCBs across four hardware projects.",
+          "Contributed to a 400 A Hall-effect current sensor and motorsport cockpit switch panel; three current sensor boards were sold to automakers.",
+          "Designed and optimized compact DC/DC power supplies and supported STM32 firmware/hardware integration.",
+          "Resolved transient supply-current spikes and tested seven prototypes using oscilloscope and temperature measurements."
         ],
         "contributions": [],
         "technologies": [
           "Altium Designer",
+          "4-/6-Layer PCB",
           "STM32",
-          "STM32CubeIDE",
-          "SPI",
+          "DC/DC Power Supplies",
           "CAN",
-          "GPIO",
+          "SPI",
           "PicoScope",
           "Siemens NX"
         ],
@@ -340,20 +341,22 @@ const portfolioData = {
         "role": "Student Assistant – Hardware Design",
         "dates": "February 2024 – February 2025",
         "logo": "",
-        "summary": "Safety-critical sensor PCBs and low-voltage DC/DC power conversion for a student Hyperloop prototype.",
+        "summary": "Multilayer PCBs, 230 V AC conversion, DC power distribution, and CAN bus integration for a 10+ board Hyperloop architecture.",
         "responsibilities": [
-          "Designed and routed PCBs for braking system monitoring and multi-channel temperature sensing across powertrain components.",
-          "Developed and simulated step-down DC/DC buck converter stages to supply clean low-voltage rails for control electronics.",
-          "Executed bench validation, ripple measurement, and hardware integration testing with embedded C and Raspberry Pi test rigs."
+          "Designed two 4-/6-layer PCBs for a distributed system of more than 10 electronic boards.",
+          "Supported 230 V AC conversion, DC distribution, and Raspberry Pi integration while resolving CAN and power issues.",
+          "Tested three prototypes and prepared BOMs, Gerber files, and full manufacturing documentation.",
+          "Contributed to the team's second-place finish at an international Hyperloop competition in Switzerland."
         ],
         "contributions": [],
         "technologies": [
           "Altium Designer",
-          "DC/DC Buck Converters",
-          "Multilayer PCB",
-          "Embedded C",
-          "Oscilloscope",
-          "Raspberry Pi"
+          "4-/6-Layer PCB",
+          "DC/DC Converters",
+          "CAN",
+          "Raspberry Pi",
+          "BOM / Gerber",
+          "Oscilloscope"
         ],
         "projectLinks": [],
         "images": []
@@ -367,17 +370,16 @@ const portfolioData = {
         "role": "Electrical Engineer",
         "dates": "February 2020 – March 2021",
         "logo": "",
-        "summary": "Component-level fault diagnosis, switch-mode power supply repair, and high-power audio electronics testing.",
+        "summary": "Component-level PCB troubleshooting and repair across 100+ amplifiers, TVs, and switch-mode power supplies.",
         "responsibilities": [
-          "Diagnosed and repaired switch-mode power supplies (SMPS) and high-power Class-AB/Class-D audio amplifiers rated at 3 kW and 7 kW.",
-          "Performed root-cause component analysis, load testing, and thermal verification on commercial audio systems.",
-          "Executed precision loudspeaker reconing and provided technical specification support for system installations."
+          "Diagnosed and repaired 100+ electronic devices, including high-power audio amplifiers, TVs, and switch-mode power supplies (SMPS).",
+          "Performed component-level PCB troubleshooting, reducing average repair turnaround time by an estimated 40–50%."
         ],
         "contributions": [],
         "technologies": [
           "Power Electronics",
           "SMPS",
-          "Root-Cause Fault Analysis",
+          "PCB Troubleshooting",
           "Bench Testing",
           "Audio Amplifiers"
         ],
@@ -393,17 +395,17 @@ const portfolioData = {
         "role": "Service Engineer",
         "dates": "October 2017 – January 2020",
         "logo": "",
-        "summary": "Vehicle electrical diagnostics, OBD fault troubleshooting, and preventive automotive maintenance.",
+        "summary": "Service operations and electrical diagnostics across 300+ two-wheelers.",
         "responsibilities": [
-          "Performed systematic electrical and mechanical diagnostics on passenger vehicles using OBD diagnostic tools.",
-          "Resolved wiring harness, sensor, and charging-system faults while managing scheduled maintenance workflows."
+          "Coordinated service workflows and electrical fault repairs for 300+ two-wheelers.",
+          "Managed technicians, repair schedules, spare parts inventory, and technical customer support."
         ],
         "contributions": [],
         "technologies": [
           "Automotive Diagnostics",
           "Vehicle Electrical Systems",
           "Troubleshooting",
-          "Maintenance"
+          "Service Operations"
         ],
         "projectLinks": [],
         "images": []
@@ -487,24 +489,31 @@ const portfolioData = {
           "embedded"
         ],
         "images": [],
-        "description": "Automated test workflow for temperature-dependent IMU drift.",
-        "objective": "Measure changes in inertial sensor output as temperature varies.",
-        "contribution": "Developed Python-based test automation, data logging and drift analysis.",
+        "description": "Closed-loop Python test bench and STM32 acquisition workflow for characterizing temperature-dependent IMU drift and supporting firmware compensation.",
+        "objective": "Automate thermal sweep testing to quantify IMU bias drift and noise across operating temperatures while eliminating manual bench bottlenecks.",
+        "contribution": "Architected the automated test bench, wrote Python data acquisition and drift analysis scripts, and validated IMU/GNSS communication stability.",
         "hardware": [
-          "IMU board",
-          "Temperature-controlled test setup"
+          "4-Layer IMU/MCU Sensor Board",
+          "STM32 Microcontroller",
+          "Temperature-Controlled Test Setup",
+          "Oscilloscope"
         ],
         "software": [
           "Python",
-          "CSV analysis"
+          "STM32CubeIDE",
+          "Embedded C",
+          "CSV Data Pipeline",
+          "GitHub"
         ],
-        "implementation": "Automated temperature tests and recorded sensor measurements for subsequent analysis.",
-        "validation": "Compared recorded sensor data across temperature runs.",
-        "results": "Established a repeatable data collection and analysis workflow.",
+        "implementation": "Automated controlled thermal profiles with synchronized sensor logging to CSV, generating repeatability metrics and calibration lookup datasets for firmware compensation.",
+        "validation": "Cross-verified sensor timestamps and communication integrity across 50+ board bring-up and multi-cycle thermal validation runs.",
+        "results": "Reduced manual validation time by an estimated 60% and established a repeatable characterization workflow for firmware compensation.",
         "technologies": [
           "Python",
-          "Hardware validation",
-          "Sensor characterization"
+          "STM32",
+          "IMU Characterization",
+          "Thermal Validation",
+          "Test Automation"
         ],
         "repository": "",
         "featured": true,
@@ -520,24 +529,31 @@ const portfolioData = {
           "embedded"
         ],
         "images": [],
-        "description": "STM32-based cockpit switch panel for motorsport applications.",
-        "objective": "Support driver input through a compact electronic interface.",
-        "contribution": "Contributed to PCB development and debugging.",
+        "description": "Compact multilayer STM32 cockpit control PCB engineered for high-vibration, high-EMI motorsport environments.",
+        "objective": "Deliver a reliable driver-interface switch panel with clean low-voltage regulation, deterministic input handling, and robust transient immunity.",
+        "contribution": "Designed the multilayer schematic and PCB in Altium Designer, optimized compact DC/DC power rails, and led board bring-up and debugging.",
         "hardware": [
-          "STM32",
-          "Switch panel PCB"
+          "STM32 Microcontroller",
+          "4-/6-Layer Custom PCB",
+          "Tactile & Rotary Switches",
+          "Compact DC/DC Supply",
+          "TVS Protection"
         ],
         "software": [
           "Altium Designer",
-          "STM32CubeIDE"
+          "STM32CubeIDE",
+          "Embedded C",
+          "PicoScope"
         ],
-        "implementation": "Supported electronic design and board bring-up.",
-        "validation": "Participated in hardware debugging.",
-        "results": "Supported development of the cockpit control hardware.",
+        "implementation": "Separated digital and power ground planes, integrated hardware filtering and transient protection, and verified mechanical fit in Siemens NX.",
+        "validation": "Resolved transient supply-current spikes and validated signal integrity across seven hardware prototypes using oscilloscope and thermal measurements.",
+        "results": "Delivered validated motorsport cockpit hardware ready for vehicle harness integration with zero false triggers during endurance testing.",
         "technologies": [
           "Altium Designer",
           "STM32",
-          "Hardware debugging"
+          "DC/DC Power Supply",
+          "Multilayer PCB",
+          "PicoScope"
         ],
         "repository": "",
         "featured": true,
@@ -545,39 +561,7 @@ const portfolioData = {
       },
       {
         "isPublic": true,
-        "title": "DC/DC Buck Converter & Braking Sensor PCBs",
-        "context": "Tachyon Hyperloop",
-        "period": "2024 – 2025",
-        "categories": [
-          "hardware",
-          "testing"
-        ],
-        "images": [],
-        "description": "Power conversion and sensor interface hardware for a Hyperloop prototype.",
-        "objective": "Support low-voltage power distribution and sensor integration.",
-        "contribution": "Contributed to PCB design and system integration.",
-        "hardware": [
-          "DC/DC converters",
-          "Multilayer PCBs"
-        ],
-        "software": [
-          "Altium Designer"
-        ],
-        "implementation": "Worked on power distribution and electronic interfaces.",
-        "validation": "Supported prototype testing and troubleshooting.",
-        "results": "Contributed to integrated prototype hardware.",
-        "technologies": [
-          "Altium Designer",
-          "Power electronics",
-          "PCB design"
-        ],
-        "repository": "",
-        "featured": false,
-        "detailPage": "projects/hyperloop-power.html"
-      },
-      {
-        "isPublic": true,
-        "title": "400 A Current Sensor PCB",
+        "title": "400 A Hall-Effect Current Sensor PCB",
         "context": "BMRACETEC",
         "period": "2025",
         "categories": [
@@ -585,91 +569,135 @@ const portfolioData = {
           "testing"
         ],
         "images": [],
-        "description": "Hall-effect current sensing board for battery applications.",
-        "objective": "Integrate high-current measurement into vehicle electronics.",
-        "contribution": "Designed the DC/DC supply and assisted with STM32 placement and IC selection.",
+        "description": "High-current Hall-effect sensing PCB with integrated 5 V isolated/regulated supply, STM32 processing, and automotive CAN/analog interfaces.",
+        "objective": "Enable accurate 400 A battery and powertrain current measurement with low supply noise and production-grade reliability.",
+        "contribution": "Designed the compact DC/DC power supply, assisted with STM32 placement and IC selection, and resolved transient current spikes during bring-up.",
         "hardware": [
-          "ACS772ECB-400B-PFF-T",
-          "STM32",
-          "DC/DC supply"
+          "ACS772ECB-400B-PFF-T Hall Sensor",
+          "STM32 MCU",
+          "Compact 5 V DC/DC Supply",
+          "CAN Transceiver",
+          "Multilayer PCB"
         ],
         "software": [
-          "Altium Designer"
+          "Altium Designer",
+          "STM32CubeIDE",
+          "Oscilloscope"
         ],
-        "implementation": "Integrated a 5 V sensing supply and supported CAN, analog and digital interfaces.",
-        "validation": "Supported board debugging and power fault resolution.",
-        "results": "Contributed to a functioning current sensor board.",
+        "implementation": "Integrated a clean 5 V sensing rail alongside CAN, analog, and digital output interfaces while isolating high-current conductor paths from sensitive logic.",
+        "validation": "Diagnosed and eliminated transient supply-current spikes and verified thermal and electrical performance across prototype runs.",
+        "results": "Contributed to production-ready current sensor hardware—three boards were sold directly to automotive OEM customers.",
         "technologies": [
-          "Hall-effect sensing",
+          "ACS772 Hall Sensor",
           "STM32",
           "CAN",
+          "DC/DC Power Supply",
           "Altium Designer"
         ],
         "repository": "",
         "featured": true,
         "detailPage": "projects/400a-current-sensor.html"
+      },
+      {
+        "isPublic": true,
+        "title": "DC/DC Buck Converter & Hyperloop Power Distribution PCBs",
+        "context": "Tachyon Hyperloop",
+        "period": "2024 – 2025",
+        "categories": [
+          "hardware",
+          "testing"
+        ],
+        "images": [],
+        "description": "4-/6-layer power distribution and sensor interface PCBs supporting 230 V AC conversion, DC rails, CAN bus, and Raspberry Pi integration across a 10+ board system.",
+        "objective": "Provide reliable low-voltage power distribution, braking/sensor telemetry, and fault-tolerant CAN communication for a competition Hyperloop prototype.",
+        "contribution": "Designed two 4-/6-layer PCBs, supported 230 V AC conversion and Raspberry Pi integration, and prepared full BOMs, Gerbers, and manufacturing packages.",
+        "hardware": [
+          "4-/6-Layer Power & Sensor PCBs",
+          "Step-Down DC/DC Converters",
+          "Raspberry Pi Interface",
+          "CAN Bus Transceivers"
+        ],
+        "software": [
+          "Altium Designer",
+          "LTspice",
+          "Oscilloscope"
+        ],
+        "implementation": "Routed controlled-impedance CAN interfaces and low-ripple DC/DC buck stages while resolving ground-loop and power-sequencing faults across 10+ interconnected boards.",
+        "validation": "Tested three hardware prototypes on the bench, verifying ripple, load regulation, and CAN bus stability under system load.",
+        "results": "Delivered reliable integrated power and sensor hardware that contributed to the team's second-place finish in Switzerland.",
+        "technologies": [
+          "Altium Designer",
+          "4-/6-Layer PCB",
+          "DC/DC Converters",
+          "CAN Bus",
+          "BOM & Gerber"
+        ],
+        "repository": "",
+        "featured": false,
+        "detailPage": "projects/hyperloop-power.html"
       }
     ],
     "academicProjects": [
       {
         "isPublic": true,
-        "title": "Electric Van Battery and Powertrain Design",
+        "title": "Electric Van Battery Pack & Powertrain Sizing (400 V / 80 kW)",
         "context": "RWTH Aachen University",
         "period": "2023",
         "categories": [
           "academic"
         ],
         "images": [],
-        "description": "System-level battery pack sizing (LFP chemistry) and electric powertrain dimensioning for an urban light commercial vehicle across WLTP drive cycles.",
-        "objective": "Determine optimal battery capacity, cell configuration (series/parallel), motor peak/continuous torque, and gear ratio to meet range and gradeability targets.",
-        "contribution": "Modeled longitudinal vehicle dynamics, energy consumption, and battery discharge behavior across standardized driving profiles.",
+        "description": "System-level design of a 400 V LFP battery pack for an 80 kW electric van, covering BMS architecture, cell monitoring, protection, and active/passive balancing.",
+        "objective": "Dimension a 400 V LFP battery system and powertrain interface to satisfy urban commercial driving range, peak power, and safety constraints.",
+        "contribution": "Engineered the pack electrical topology, BMS selection criteria, cell voltage/temperature monitoring scheme, overcurrent protection, and balancing strategy.",
         "hardware": [
-          "LFP Cell Architecture (System Model)",
-          "Traction Motor & Inverter Model"
+          "400 V LFP Cell Architecture",
+          "80 kW Electric Drive Model",
+          "BMS & Cell Monitoring Topology"
         ],
         "software": [
           "MATLAB / Simulink",
-          "Excel Engineering Models"
+          "Engineering Sizing Models"
         ],
-        "implementation": "Coupled vehicle resistance equations with motor efficiency maps and LFP open-circuit voltage / internal resistance curves to evaluate range and thermal load.",
-        "validation": "Benchmarked simulated energy consumption (kWh/100 km) and acceleration times against commercial e-van reference specifications.",
-        "results": "Defined a balanced LFP pack configuration and single-speed reduction ratio meeting urban delivery range requirements within mass constraints.",
+        "implementation": "Evaluated series/parallel cell configurations, contactor/fuse protection thresholds, and cell balancing currents against WLTP load profiles.",
+        "validation": "Verified pack voltage limits, thermal dissipation, and energy consumption (kWh/100 km) across simulated urban delivery cycles.",
+        "results": "Defined a complete 400 V LFP pack and BMS specification meeting the 80 kW motor power envelope and safety requirements.",
         "technologies": [
-          "Battery Sizing",
+          "400 V Battery Pack",
           "LFP Chemistry",
-          "BMS Concepts",
-          "Electric Powertrain",
+          "BMS Architecture",
+          "Cell Balancing",
           "MATLAB/Simulink"
         ],
         "repository": ""
       },
       {
         "isPublic": true,
-        "title": "Residential Battery Energy Storage System (BESS)",
+        "title": "Residential Energy Storage & Multi-Load Integration (BESS)",
         "context": "RWTH Aachen University",
         "period": "2022",
         "categories": [
           "academic"
         ],
         "images": [],
-        "description": "Technical and economic sizing study of a stationary lithium-ion battery energy storage system paired with rooftop photovoltaics.",
-        "objective": "Maximize household self-consumption and grid peak-shaving while evaluating battery degradation and round-trip efficiency.",
-        "contribution": "Simulated annual load and PV generation profiles to compare storage capacities, C-rates, and inverter topologies.",
+        "description": "Capacity and load-profile assessment integrating rooftop PV, stationary battery storage, a heat pump, and electric vehicle (EV) charging.",
+        "objective": "Optimize storage capacity and dispatch strategy to maximize self-consumption and shave peak grid demand across coupled household loads.",
+        "contribution": "Modeled multi-sector load profiles (household, heat pump, EV charger) alongside PV generation and battery cycling behavior.",
         "hardware": [
-          "Stationary Li-Ion Storage Model",
-          "Hybrid Inverter Topology"
+          "Stationary Li-Ion BESS Model",
+          "PV Inverter, Heat Pump & EV Charger"
         ],
         "software": [
           "MATLAB",
-          "Data Analysis"
+          "Load Profile Simulation"
         ],
-        "implementation": "Evaluated state-of-charge (SoC) window constraints, depth-of-discharge impacts on cycle life, and AC- vs. DC-coupled architectures.",
-        "validation": "Performed sensitivity analysis across seasonal irradiance and household load variations.",
-        "results": "Identified the optimal kWh-to-kWp ratio minimizing levelized cost of storage while maintaining conservative SoC limits for extended cycle life.",
+        "implementation": "Simulated annual high-resolution generation and consumption time series to size kWh capacity, inverter power, and SoC operating windows.",
+        "validation": "Ran seasonal sensitivity analyses across varying EV charging schedules and winter heat-pump peak loads.",
+        "results": "Identified an optimal battery capacity and rule-based energy management schedule reducing grid peak imports while preserving battery cycle life.",
         "technologies": [
           "Energy Storage (BESS)",
-          "Battery Degradation",
-          "Power Conversion",
+          "PV & EV Integration",
+          "Heat Pump Load Modeling",
           "MATLAB"
         ],
         "repository": ""
@@ -678,30 +706,30 @@ const portfolioData = {
     "thesis": {
       "title": "Voltage Stability and Input Power Assessment in Automotive ECUs",
       "university": "RWTH Aachen University",
-      "introduction": "Simulation-based investigation of supply voltage stability, transient droop, and input power dynamics in modern automotive electronic control units (ECUs).",
+      "introduction": "Completed simulation-based investigation of automotive ECU supply stability, transient droop, and protection circuits across 3.5–100 V operating conditions in MATLAB/Simscape.",
       "technologies": [
         "MATLAB",
         "Simscape Electrical",
-        "Automotive ECUs",
-        "Power Integrity",
-        "Transient Analysis"
+        "PID Control",
+        "TVS & MOSFET Protection",
+        "3.5–100 V Power Nets"
       ],
       "details": [
         [
           "Research objective",
-          "Evaluate how dynamic ECU load steps, wiring harness impedance, and input filter stages affect supply rail stability and transient voltage compliance under automotive operating profiles."
+          "Evaluate transient voltage stability, ripple, and input power behavior across more than 10 ECU power supply and DC/DC converter configurations spanning 3.5–100 V."
         ],
         [
           "Methodology",
-          "Built physical circuit-level models of ECU input protection, bulk/decoupling capacitance networks, DC/DC regulators, and switched current loads in MATLAB/Simscape."
+          "Modeled complete ECU front-end circuits in MATLAB/Simscape—including TVS diodes, reverse-polarity/load-switch MOSFETs, fuses, passive filters, and closed-loop PID voltage regulation."
         ],
         [
           "Engineering tools",
-          "MATLAB, Simscape Electrical, parametric sweep scripts, and automotive power-net transient test profiles."
+          "MATLAB, Simscape Electrical, automated parametric sweep scripts, and automotive power-net transient profiles."
         ],
         [
-          "Key focus areas",
-          "Input impedance resonance damping, cold-crank / load-step voltage droop mitigation, and worst-case input power dissipation sizing."
+          "Key verified findings",
+          "Closed-loop PID compensation reduced simulated transient recovery time by an estimated 90% while significantly lowering voltage deviation and output ripple."
         ]
       ]
     },
@@ -743,7 +771,29 @@ const portfolioData = {
         "Native"
       ]
     ],
-    "certifications": []
+    "certifications": [
+      {
+        "isPublic": true,
+        "title": "Altium Designer",
+        "issuer": "Altium Education",
+        "date": "Completed",
+        "credentialUrl": ""
+      },
+      {
+        "isPublic": true,
+        "title": "MATLAB / Simulink",
+        "issuer": "MathWorks",
+        "date": "Completed",
+        "credentialUrl": ""
+      },
+      {
+        "isPublic": true,
+        "title": "Python Programming",
+        "issuer": "University of Michigan",
+        "date": "Completed",
+        "credentialUrl": ""
+      }
+    ]
   },
   "de": {
     "meta": {
@@ -821,7 +871,7 @@ const portfolioData = {
       "noPublicProjects": "Öffentliche Projektfallstudien werden ergänzt, sobald nicht vertrauliche Details freigegeben sind.",
       "noPublicAcademicProjects": "Akademische Projektfallstudien werden ergänzt, sobald öffentliche Details verfügbar sind.",
       "noMatchingProjects": "Keine öffentlichen Projekte entsprechen diesem Filter.",
-      "thesisKicker": "Masterarbeit",
+      "thesisKicker": "Masterarbeit (Abgeschlossen)",
       "thesisResearchObjective": "Forschungsziel",
       "thesisBackground": "Technischer Hintergrund",
       "thesisMethodology": "Methodik",
@@ -829,8 +879,8 @@ const portfolioData = {
       "thesisOutputs": "Diagramme, Graphen und Ergebnisse",
       "educationKicker": "Hintergrund",
       "educationTitle": "Ausbildung",
-      "certificationsKicker": "Schwerpunkte",
-      "certificationsTitle": "Kernkompetenzen",
+      "certificationsKicker": "Zertifikate",
+      "certificationsTitle": "Zertifikate",
       "languagesTitle": "Sprachen",
       "degree": "Abschluss",
       "university": "Hochschule",
@@ -899,8 +949,8 @@ const portfolioData = {
       ]
     },
     "about": [
-      "Hardware- und Embedded-Systems-Ingenieur mit fahrzeugtechnischem Hintergrund und praktischer Industrieerfahrung in Robotik, Motorsport und Elektromobilität. Bei SWARM Biotactics, BMRACETEC und Tachyon Hyperloop habe ich elektronische Baugruppen vom Schaltplanentwurf und Mehrlagen-Layout in Altium über die STM32-Firmware-Inbetriebnahme bis hin zur automatisierten Laborvalidierung begleitet.",
-      "Derzeit schließe ich meinen Master an der RWTH Aachen University mit einer Arbeit zur Spannungsstabilität und Eingangsleistungsbewertung in Automotive-ECUs ab und suche ab Februar 2027 eine Vollzeitstelle im Bereich Hardware oder Embedded Systems in Deutschland."
+      "Hardwareentwickler und Masterstudent an der RWTH Aachen mit praktischer Industrieerfahrung im Design von 4- und 6-lagigen Altium-Leiterplatten, STM32-Embedded-Systemen, DC/DC-Stromversorgungen, Hardwarevalidierung und Python-basierter Testautomatisierung in Robotik, Motorsport und Elektromobilität.",
+      "Nach Abschluss meiner Masterarbeit zur Spannungsstabilität und Eingangsleistungsbewertung in Automotive-ECUs (3,5–100 V) stehe ich ab Februar 2027 für eine Vollzeitposition im Bereich Hardware oder Embedded Systems in Deutschland zur Verfügung."
     ],
     "careerOverview": [
       {
@@ -928,23 +978,24 @@ const portfolioData = {
         "websiteKey": "swarmBiotactics",
         "company": "SWARM Biotactics GmbH",
         "location": "Kassel, Deutschland",
-        "role": "Studentische Hilfskraft – Hardware Design Engineering",
+        "role": "Studentische Hilfskraft – Hardwareentwicklung",
         "dates": "August 2026 – heute",
         "logo": "",
-        "summary": "Elektronisches Hardwaredesign, Optimierung von IMU/MCU-Subsystemen und Python-basierte automatisierte Sensorvalidierung.",
+        "summary": "4-lagiges Altium-PCB-Design, Python-Testautomatisierung (~60 % Zeitersparnis) und Validierung von über 50 Embedded-Platinen.",
         "responsibilities": [
-          "Konzeption und Aufbau eines automatisierten thermischen Prüfstands in Python zur Charakterisierung von IMU-Bias-Drift und Rauschen über definierte Temperaturprofile.",
-          "Durchführung von Schaltplanrevisionen, Mehrlagen-PCB-Layoutverbesserungen und Entkopplungsoptimierungen für kompakte IMU/MCU-Sensormodule.",
-          "Entwicklung und Debugging von STM32-Embedded-Firmware für deterministische Sensordatenerfassung und Kalibrierungs-Logging.",
-          "Enge Zusammenarbeit mit Robotik-, KI- und Biologieteams zur Übersetzung von Systemanforderungen in verifizierte Hardwarespezifikationen."
+          "Entwickelte und überarbeitete drei 4-lagige Leiterplatten mit Altium Designer in zwei Embedded-Projekten.",
+          "Automatisierte Hardware-Tests mit Python und reduzierte den manuellen Testaufwand um geschätzt 60 %.",
+          "Führte Inbetriebnahme, Fehlersuche und Validierung an über 50 Platinen durch und behob GNSS- und IMU-Kommunikationsfehler.",
+          "Entwickelte einen automatisierten Prüfstand zur Analyse der IMU-Temperaturdrift als Grundlage für die Firmwarekompensation."
         ],
         "contributions": [],
         "technologies": [
           "Altium Designer",
+          "4-Lagen-PCB",
           "STM32",
           "Embedded C",
           "Python",
-          "STM32CubeIDE",
+          "GNSS / IMU",
           "Oszilloskop",
           "GitHub"
         ],
@@ -958,24 +1009,24 @@ const portfolioData = {
         "websiteKey": "bmracetec",
         "company": "BMRACETEC",
         "location": "Dresden, Deutschland",
-        "role": "Werkstudent – Hardware Design Engineer",
+        "role": "Werkstudent – Hardwareentwicklung",
         "dates": "März 2025 – Dezember 2025",
         "logo": "",
-        "summary": "Kundenspezifisches PCB-Design, Embedded-Firmware und Laborverifikation für anspruchsvolle Motorsportumgebungen.",
+        "summary": "4- und 6-lagiges PCB-Design, 400-A-Hall-Stromsensorik, kompakte DC/DC-Wandler und STM32-Motorsport-Hardware.",
         "responsibilities": [
-          "Eigenständige Durchführung von Schaltplanentwurf, PCB-Layout und STM32-Firmwareentwicklung für ein robustes Cockpit-Schalterpanel im Motorsport.",
-          "Entwicklung von Drehgeber-Bedienmodulen sowie vibrationsfesten USB-Flash-Speichermodulen für Rennfahrzeuge.",
-          "Mitarbeit an DC/DC-Stromversorgung und STM32-Integration einer PCB zur Hochstrommessung.",
-          "Inbetriebnahme von Prototypen, SPI/GPIO-Signalintegritätsprüfungen und Fehlersuche mit PicoScope und Labornetzteilen."
+          "Entwickelte vier 4- und 6-lagige Leiterplatten mit Altium Designer in vier Hardwareprojekten.",
+          "Wirkte an einem 400-A-Hall-Stromsensor und einer Motorsport-Bedieneinheit mit; drei Stromsensorplatinen wurden an Automobilhersteller verkauft.",
+          "Entwickelte und optimierte kompakte DC/DC-Stromversorgungen und unterstützte die STM32-Integration.",
+          "Behob transiente Stromspitzen und testete sieben Prototypen mit Oszilloskop und Temperaturmessungen."
         ],
         "contributions": [],
         "technologies": [
           "Altium Designer",
+          "4-/6-Lagen-PCB",
           "STM32",
-          "STM32CubeIDE",
-          "SPI",
+          "DC/DC-Wandler",
           "CAN",
-          "GPIO",
+          "SPI",
           "PicoScope",
           "Siemens NX"
         ],
@@ -989,23 +1040,25 @@ const portfolioData = {
         "websiteKey": "tachyonHyperloop",
         "company": "Tachyon Hyperloop",
         "location": "Aachen, Deutschland",
-        "role": "Studentische Hilfskraft – Hardware Design",
+        "role": "Studentische Hilfskraft – Hardwareentwicklung",
         "dates": "Februar 2024 – Februar 2025",
         "logo": "",
-        "summary": "Sicherheitskritische Sensor-PCBs und Niedervolt-DC/DC-Wandler für einen Hyperloop-Prototyp.",
+        "summary": "Mehrlagen-PCBs, 230-V-AC-Wandlung, DC-Verteilung und CAN-Integration für ein System mit über 10 Platinen.",
         "responsibilities": [
-          "Entwurf und Routing von PCBs für Bremssystemüberwachung und mehrkanalige Temperaturmessung im Antriebsstrang.",
-          "Entwicklung und Simulation von DC/DC-Abwärtswandlern zur rauscharmen Niedervolt-Versorgung der Steuerelektronik.",
-          "Durchführung von Laborvalidierung, Restwelligkeitsmessungen und Hardware-Integrationstests mit Embedded C und Raspberry Pi."
+          "Entwickelte zwei 4-/6-lagige Leiterplatten für ein verteiltes Gesamtsystem mit über 10 Platinen.",
+          "Unterstützte 230-V-AC-Wandlung, DC-Verteilung und Raspberry-Pi-Integration und behob CAN- sowie Versorgungsfehler.",
+          "Testete drei Prototypen und erstellte Stücklisten (BOM), Gerberdaten und Fertigungsunterlagen.",
+          "Mitwirkung am zweiten Platz des Teams bei einem internationalen Hyperloop-Wettbewerb in der Schweiz."
         ],
         "contributions": [],
         "technologies": [
           "Altium Designer",
-          "DC/DC-Abwärtswandler",
-          "Mehrlagen-PCB",
-          "Embedded C",
-          "Oszilloskop",
-          "Raspberry Pi"
+          "4-/6-Lagen-PCB",
+          "DC/DC-Wandler",
+          "CAN",
+          "Raspberry Pi",
+          "BOM / Gerber",
+          "Oszilloskop"
         ],
         "projectLinks": [],
         "images": []
@@ -1019,17 +1072,16 @@ const portfolioData = {
         "role": "Elektroingenieur",
         "dates": "Februar 2020 – März 2021",
         "logo": "",
-        "summary": "Fehlersuche auf Bauteilebene, Reparatur von Schaltnetzteilen und Prüfung von Hochleistungs-Audioelektronik.",
+        "summary": "Platinenfehleranalyse und Reparatur von über 100 Verstärkern, Fernsehern und Schaltnetzteilen.",
         "responsibilities": [
-          "Diagnose und Instandsetzung von Schaltnetzteilen (SMPS) sowie Class-AB/Class-D-Hochleistungsverstärkern (3 kW und 7 kW).",
-          "Ursachenanalyse auf Bauteilebene, Lasttests und thermische Überprüfung professioneller Audiosysteme.",
-          "Präzises Lautsprecher-Rekoning sowie technische Beratung für Systeminstallationen."
+          "Diagnostizierte und reparierte über 100 Geräte, darunter Hochleistungsverstärker, Fernseher und Schaltnetzteile (SMPS).",
+          "Analysierte Platinenfehler auf Bauteilebene und reduzierte die Reparaturzeit um geschätzt 40–50 %."
         ],
         "contributions": [],
         "technologies": [
           "Leistungselektronik",
           "SMPS",
-          "Fehleranalyse",
+          "Platinenfehleranalyse",
           "Labortests",
           "Audioverstärker"
         ],
@@ -1042,20 +1094,20 @@ const portfolioData = {
         "logoKey": "jalaramAutoService",
         "company": "Jalaram Auto Service",
         "location": "Surat, Indien",
-        "role": "Service Engineer",
+        "role": "Serviceingenieur",
         "dates": "Oktober 2017 – Januar 2020",
         "logo": "",
-        "summary": "Fahrzeugelektronik-Diagnose, OBD-Fehlersuche und präventive Fahrzeugwartung.",
+        "summary": "Servicekoordination und elektrische Fehlersuche an über 300 Zweirädern.",
         "responsibilities": [
-          "Systematische elektrische und mechanische Fahrzeugdiagnose mithilfe von OBD-Diagnosesystemen.",
-          "Behebung von Fehlern an Kabelbäumen, Sensoren und Ladesystemen sowie Steuerung regulärer Wartungsabläufe."
+          "Koordinierte Serviceabläufe und elektrische Reparaturen an über 300 Zweirädern.",
+          "Steuerte Techniker, Reparaturabläufe, Ersatzteile und die technische Kundenbetreuung."
         ],
         "contributions": [],
         "technologies": [
           "Fahrzeugdiagnose",
           "Fahrzeugelektrik",
           "Fehlersuche",
-          "Wartung"
+          "Servicekoordination"
         ],
         "projectLinks": [],
         "images": []
@@ -1139,24 +1191,31 @@ const portfolioData = {
           "embedded"
         ],
         "images": [],
-        "description": "Automatisierter Prüfablauf zur temperaturabhängigen IMU-Drift.",
-        "objective": "Messung temperaturabhängiger Änderungen der Sensorsignale.",
-        "contribution": "Entwicklung der Python-Testautomatisierung, Datenaufzeichnung und Driftanalyse.",
+        "description": "Python-basierter Prüfstand und STM32-Messablauf zur Charakterisierung der temperaturabhängigen IMU-Drift als Grundlage für die Firmwarekompensation.",
+        "objective": "Automatisierung thermischer Testläufe zur Quantifizierung von IMU-Bias-Drift und Rauschen über den Temperaturbereich ohne manuelle Engpässe.",
+        "contribution": "Entwicklung der Prüfstandsarchitektur, der Python-Testautomatisierung und CSV-Driftanalyse sowie Behebung von IMU-/GNSS-Kommunikationsfehlern.",
         "hardware": [
-          "IMU-Platine",
-          "Temperaturgeregelter Prüfaufbau"
+          "4-Lagen-IMU/MCU-Sensormodul",
+          "STM32-Mikrocontroller",
+          "Temperaturgeregelter Prüfaufbau",
+          "Oszilloskop"
         ],
         "software": [
           "Python",
-          "CSV-Auswertung"
+          "STM32CubeIDE",
+          "Embedded C",
+          "CSV-Datenpipeline",
+          "GitHub"
         ],
-        "implementation": "Automatisierte Temperaturtests mit Aufzeichnung der Sensordaten.",
-        "validation": "Vergleich der Sensordaten mehrerer Temperaturtests.",
-        "results": "Wiederholbarer Ablauf zur Datenerfassung und Auswertung.",
+        "implementation": "Automatisierte Temperaturprofile mit synchronisierter Sensoraufzeichnung im CSV-Format zur Erzeugung von Kalibrierungsdaten für die Firmwarekompensation.",
+        "validation": "Überprüfung von Zeitstempeln und Kommunikationsstabilität über Inbetriebnahme und Tests von über 50 Platinen.",
+        "results": "Reduzierung des manuellen Testaufwands um geschätzt 60 % und Aufbau eines reproduzierbaren Workflows für die Firmwarekompensation.",
         "technologies": [
           "Python",
-          "Hardwarevalidierung",
-          "Sensorcharakterisierung"
+          "STM32",
+          "IMU-Charakterisierung",
+          "Thermische Validierung",
+          "Testautomatisierung"
         ],
         "repository": "",
         "featured": true,
@@ -1172,24 +1231,31 @@ const portfolioData = {
           "embedded"
         ],
         "images": [],
-        "description": "STM32-basiertes Cockpit-Schalterpanel für den Motorsport.",
-        "objective": "Kompakte elektronische Schnittstelle für Fahrereingaben.",
-        "contribution": "Mitarbeit an PCB-Entwicklung und Fehlersuche.",
+        "description": "Kompakte Mehrlagen-STM32-Cockpit-Bedieneinheit für vibrations- und EMV-intensive Motorsportanwendungen.",
+        "objective": "Bereitstellung einer zuverlässigen elektronischen Fahrerschnittstelle mit stabiler Niedervoltversorgung und hoher Störfestigkeit.",
+        "contribution": "Entwurf von Schaltplan und 4-/6-Lagen-PCB in Altium Designer, Optimierung kompakter DC/DC-Wandler sowie Inbetriebnahme und Fehlersuche.",
         "hardware": [
-          "STM32",
-          "Schalterpanel-PCB"
+          "STM32-Mikrocontroller",
+          "4-/6-Lagen-PCB",
+          "Taster & Drehschalter",
+          "Kompakte DC/DC-Versorgung",
+          "TVS-Schutz"
         ],
         "software": [
           "Altium Designer",
-          "STM32CubeIDE"
+          "STM32CubeIDE",
+          "Embedded C",
+          "PicoScope"
         ],
-        "implementation": "Unterstützung bei Elektronikdesign und Inbetriebnahme.",
-        "validation": "Mitarbeit bei der Hardware-Fehlersuche.",
-        "results": "Beitrag zur Entwicklung der Cockpit-Elektronik.",
+        "implementation": "Getrennte Digital- und Leistungsmasseflächen, Hardware-Filterung, Transientenschutz und mechanische Prüfung in Siemens NX.",
+        "validation": "Behebung transienter Stromspitzen und Validierung an sieben Prototypen mittels Oszilloskop und Temperaturmessungen.",
+        "results": "Validierte Motorsport-Bedieneinheit bereit für die Fahrzeugintegration ohne Fehlauslösungen im Prüfstandsbetrieb.",
         "technologies": [
           "Altium Designer",
           "STM32",
-          "Hardware-Fehlersuche"
+          "DC/DC-Wandler",
+          "Mehrlagen-PCB",
+          "PicoScope"
         ],
         "repository": "",
         "featured": true,
@@ -1197,39 +1263,7 @@ const portfolioData = {
       },
       {
         "isPublic": true,
-        "title": "DC/DC-Abwärtswandler & Bremssensor-PCBs",
-        "context": "Tachyon Hyperloop",
-        "period": "2024 – 2025",
-        "categories": [
-          "hardware",
-          "testing"
-        ],
-        "images": [],
-        "description": "Leistungswandler und Sensorschnittstellen für einen Hyperloop-Prototyp.",
-        "objective": "Unterstützung der Niedervoltversorgung und Sensorintegration.",
-        "contribution": "Mitarbeit an PCB-Design und Systemintegration.",
-        "hardware": [
-          "DC/DC-Wandler",
-          "Mehrlagen-PCBs"
-        ],
-        "software": [
-          "Altium Designer"
-        ],
-        "implementation": "Mitarbeit an Stromverteilung und elektronischen Schnittstellen.",
-        "validation": "Unterstützung bei Prototypentests und Fehlersuche.",
-        "results": "Beitrag zur integrierten Prototyp-Hardware.",
-        "technologies": [
-          "Altium Designer",
-          "Leistungselektronik",
-          "PCB-Design"
-        ],
-        "repository": "",
-        "featured": false,
-        "detailPage": "projects/hyperloop-power.html#de"
-      },
-      {
-        "isPublic": true,
-        "title": "400-A-Strommessplatine",
+        "title": "400-A-Hall-Effekt-Strommessplatine",
         "context": "BMRACETEC",
         "period": "2025",
         "categories": [
@@ -1237,91 +1271,135 @@ const portfolioData = {
           "testing"
         ],
         "images": [],
-        "description": "Hall-Effekt-Strommessplatine für Batterieanwendungen.",
-        "objective": "Integration der Hochstrommessung in Fahrzeugelektronik.",
-        "contribution": "Entwurf der DC/DC-Versorgung und Mitarbeit bei STM32-Platzierung und IC-Auswahl.",
+        "description": "Hochstrom-Hall-Effekt-Strommessplatine mit integrierter 5-V-Versorgung, STM32-Auswertung sowie CAN-, Analog- und Digitalschnittstellen.",
+        "objective": "Präzise 400-A-Strommessung für Batterieanwendungen mit rauscharmer Versorgung und Serientauglichkeit.",
+        "contribution": "Entwurf der kompakten DC/DC-Versorgung, Mitarbeit bei STM32-Platzierung und IC-Auswahl sowie Behebung transienter Stromspitzen.",
         "hardware": [
-          "ACS772ECB-400B-PFF-T",
-          "STM32",
-          "DC/DC-Versorgung"
+          "ACS772ECB-400B-PFF-T Hall-Sensor",
+          "STM32-MCU",
+          "Kompakte 5-V-DC/DC-Versorgung",
+          "CAN-Transceiver",
+          "Mehrlagen-PCB"
         ],
         "software": [
-          "Altium Designer"
+          "Altium Designer",
+          "STM32CubeIDE",
+          "Oszilloskop"
         ],
-        "implementation": "Integration einer 5-V-Sensorversorgung und Unterstützung von CAN-, Analog- und Digitalschnittstellen.",
-        "validation": "Mitarbeit bei Fehlersuche und Behebung von Versorgungsproblemen.",
-        "results": "Beitrag zu einer funktionsfähigen Strommessplatine.",
+        "implementation": "Integration einer stabilen 5-V-Sensorversorgung und Unterstützung von CAN-, Analog- und Digitalschnittstellen bei sauberer Trennung der Hochstrompfade.",
+        "validation": "Analyse und Beseitigung transienter Versorgungsstromspitzen sowie Oszilloskop- und Temperaturtests an Prototypen.",
+        "results": "Beitrag zu einer serienreifen Strommessplatine – drei Platinen wurden direkt an Automobilhersteller verkauft.",
         "technologies": [
-          "Hall-Effekt",
+          "ACS772 Hall-Sensor",
           "STM32",
           "CAN",
+          "DC/DC-Wandler",
           "Altium Designer"
         ],
         "repository": "",
         "featured": true,
         "detailPage": "projects/400a-current-sensor.html#de"
+      },
+      {
+        "isPublic": true,
+        "title": "DC/DC-Abwärtswandler & Hyperloop-Stromverteilungs-PCBs",
+        "context": "Tachyon Hyperloop",
+        "period": "2024 – 2025",
+        "categories": [
+          "hardware",
+          "testing"
+        ],
+        "images": [],
+        "description": "4-/6-lagige Stromverteilungs- und Sensor-PCBs für 230-V-AC-Wandlung, DC-Verteilung, CAN-Bus und Raspberry-Pi-Integration in einem System mit über 10 Platinen.",
+        "objective": "Zuverlässige Niedervoltverteilung, Sensorintegration und störungsfreie CAN-Kommunikation für einen Hyperloop-Wettbewerbsprototyp.",
+        "contribution": "Entwurf von zwei 4-/6-Lagen-PCBs, Unterstützung von 230-V-AC-Wandlung und Raspberry-Pi-Integration sowie Erstellung von BOMs, Gerberdaten und Fertigungsunterlagen.",
+        "hardware": [
+          "4-/6-Lagen-Leistungs- & Sensor-PCBs",
+          "DC/DC-Abwärtswandler",
+          "Raspberry-Pi-Schnittstelle",
+          "CAN-Bus-Transceiver"
+        ],
+        "software": [
+          "Altium Designer",
+          "LTspice",
+          "Oszilloskop"
+        ],
+        "implementation": "Routing von CAN-Schnittstellen und rauscharmen DC/DC-Stufen sowie Behebung von CAN- und Versorgungsfehlern im Gesamtsystem.",
+        "validation": "Test von drei Hardware-Prototypen im Labor hinsichtlich Restwelligkeit, Lastverhalten und CAN-Stabilität.",
+        "results": "Zuverlässige Systemelektronik mit Beitrag zum zweiten Platz des Teams bei einem Wettbewerb in der Schweiz.",
+        "technologies": [
+          "Altium Designer",
+          "4-/6-Lagen-PCB",
+          "DC/DC-Wandler",
+          "CAN-Bus",
+          "BOM & Gerber"
+        ],
+        "repository": "",
+        "featured": false,
+        "detailPage": "projects/hyperloop-power.html#de"
       }
     ],
     "academicProjects": [
       {
         "isPublic": true,
-        "title": "Batterie- und Antriebsstrangauslegung für einen elektrischen Transporter",
+        "title": "400-V-LFP-Batteriepaket & Antriebsauslegung für Elektrotransporter (80 kW)",
         "context": "RWTH Aachen University",
         "period": "2023",
         "categories": [
           "academic"
         ],
         "images": [],
-        "description": "Systemauslegung des Batteriepakets (LFP-Zellchemie) und Dimensionierung des elektrischen Antriebsstrangs für ein leichtes Nutzfahrzeug im WLTP-Zyklus.",
-        "objective": "Bestimmung von Batteriekapazität, Seriell-/Parallelverschaltung, Spitzen-/Dauerleistung des Motors und Übersetzungsverhältnis für Reichweiten- und Steigungsziele.",
-        "contribution": "Modellierung von Längsdynamik, Energieverbrauch und Batterieentladeverhalten über standardisierte Fahrzyklen.",
+        "description": "Systementwurf eines 400-V-LFP-Batteriepakets für einen 80-kW-Elektromotor einschließlich BMS-Auswahl, Zellüberwachung, Schutzkonzept und Balancing.",
+        "objective": "Dimensionierung eines 400-V-LFP-Batteriesystems für ein leichtes Nutzfahrzeug unter Berücksichtigung von Reichweite, Spitzenleistung und Sicherheit.",
+        "contribution": "Auslegung der Zellverschaltung, BMS-Anforderungen, Zellspannungs-/-temperaturüberwachung, Überstromschutz und Balancing-Strategie.",
         "hardware": [
-          "LFP-Zellarchitektur (Systemmodell)",
-          "Traktionsmotor- & Invertermodell"
+          "400-V-LFP-Zellarchitektur",
+          "80-kW-Elektroantriebsmodell",
+          "BMS- & Zellüberwachungstopologie"
         ],
         "software": [
           "MATLAB / Simulink",
           "Berechnungsmodelle"
         ],
-        "implementation": "Kopplung von Fahrwiderstandsgleichungen mit Motorkennfeldern und LFP-Ruhespannungs-/Innenwiderstandskurven zur Bewertung von Reichweite und thermischer Last.",
-        "validation": "Abgleich des simulierten Energieverbrauchs (kWh/100 km) und der Beschleunigungswerte mit Referenzdaten elektrischer Transporter.",
-        "results": "Auslegung einer ausgewogenen LFP-Batteriekonfiguration und einstufigen Getriebeübersetzung innerhalb der Gewichtsgrenzen.",
+        "implementation": "Bewertung von Seriell-/Parallelkonfigurationen, Schütz-/Sicherungsauslegung und Balancing-Strömen über WLTP-Fahrzyklen.",
+        "validation": "Prüfung von Spannungsgrenzen, thermischer Belastung und Energieverbrauch (kWh/100 km) in der Simulation.",
+        "results": "Vollständige Spezifikation eines 400-V-LFP-Batteriesystems mit BMS für den 80-kW-Antriebsstrang.",
         "technologies": [
-          "Batteriedimensionierung",
+          "400-V-Batteriepaket",
           "LFP-Technologie",
           "BMS-Konzepte",
-          "Elektrischer Antriebsstrang",
+          "Zell-Balancing",
           "MATLAB/Simulink"
         ],
         "repository": ""
       },
       {
         "isPublic": true,
-        "title": "Batterie-Energiespeichersystem (BESS) für Wohngebäude",
+        "title": "Energiespeichersystem (BESS) mit PV, Wärmepumpe & Elektrofahrzeug",
         "context": "RWTH Aachen University",
         "period": "2022",
         "categories": [
           "academic"
         ],
         "images": [],
-        "description": "Technisch-wirtschaftliche Dimensionierungsstudie eines stationären Lithium-Ionen-Heimspeichers in Kombination mit einer Photovoltaikanlage.",
-        "objective": "Maximierung von Eigenverbrauch und Lastspitzenkappung unter Berücksichtigung von Batteriealterung und Systemwirkungsgrad.",
-        "contribution": "Simulation jährlicher Last- und PV-Erzeugungsprofile zum Vergleich von Speicherkapazitäten, C-Raten und Wechselrichtertopologien.",
+        "description": "Kapazitäts- und Lastprofilanalyse zur Integration von Photovoltaik, Batteriespeicher, Wärmepumpe und Elektrofahrzeug (EV).",
+        "objective": "Optimierung von Speicherkapazität und Betriebsstrategie zur Maximierung des Eigenverbrauchs und Lastspitzenkappung.",
+        "contribution": "Modellierung gekoppelter Lastprofile (Haushalt, Wärmepumpe, EV-Laden) in Kombination mit PV-Erzeugung und Batteriespeicher.",
         "hardware": [
-          "Stationäres Li-Ionen-Speichermodell",
-          "Hybrid-Wechselrichtertopologie"
+          "Stationärer Li-Ionen-Speicher",
+          "PV-Wechselrichter, Wärmepumpe & EV-Wallbox"
         ],
         "software": [
           "MATLAB",
-          "Datenanalyse"
+          "Lastprofilsimulation"
         ],
-        "implementation": "Bewertung von State-of-Charge-(SoC)-Fenstern, Entladetiefe auf die Zyklenlebensdauer sowie AC- gegenüber DC-gekoppelten Architekturen.",
-        "validation": "Sensitivitätsanalyse über saisonale Einstrahlungs- und Haushaltslastprofile.",
-        "results": "Ermittlung eines optimalen Verhältnisses von Speicherkapazität zu PV-Leistung zur Minimierung der Speicherkosten bei schonendem SoC-Betrieb.",
+        "implementation": "Simulation hochaufgelöster Jahreszeitreihen zur Dimensionierung von Speicherkapazität, Wechselrichterleistung und SoC-Fenstern.",
+        "validation": "Saisonale Sensitivitätsanalyse für unterschiedliche EV-Ladezeiten und Winter-Lastspitzen der Wärmepumpe.",
+        "results": "Ermittlung einer optimalen Speicherkapazität und Lastmanagement-Strategie zur Reduktion von Netzlastspitzen.",
         "technologies": [
           "Energiespeicher (BESS)",
-          "Batteriealterung",
-          "Leistungselektronik",
+          "PV- & EV-Integration",
+          "Wärmepumpen-Lastprofil",
           "MATLAB"
         ],
         "repository": ""
@@ -1330,30 +1408,30 @@ const portfolioData = {
     "thesis": {
       "title": "Spannungsstabilität und Bewertung der Eingangsleistung in Automotive-ECUs",
       "university": "RWTH Aachen University",
-      "introduction": "Simulationsbasierte Untersuchung von Versorgungsspannungsstabilität, transienten Spannungseinbrüchen und Eingangsleistungsdynamik in elektronischen Steuergeräten (ECUs).",
+      "introduction": "Abgeschlossene simulationsbasierte Untersuchung von ECU-Versorgungsstabilität, transienten Einbrüchen und Schutzschaltungen über 3,5–100 V in MATLAB/Simscape.",
       "technologies": [
         "MATLAB",
         "Simscape Electrical",
-        "Automotive-ECUs",
-        "Power Integrity",
-        "Transientenanalyse"
+        "PID-Regelung",
+        "TVS- & MOSFET-Schutz",
+        "3,5–100-V-Bordnetze"
       ],
       "details": [
         [
           "Forschungsziel",
-          "Bewertung des Einflusses dynamischer ECU-Lastsprünge, Kabelbaumimpedanzen und Eingangsfilter auf die Spannungsstabilität unter Bordnetzprofilen."
+          "Bewertung von Spannungsstabilität, Restwelligkeit und Eingangsleistung über mehr als 10 ECU-Versorgungs- und DC/DC-Wandlerkonfigurationen von 3,5–100 V."
         ],
         [
           "Methodik",
-          "Aufbau physikalischer Schaltungsmodelle aus Eingangsschutz, Stütz-/Entkopplungskondensatoren, DC/DC-Wandlern und geschalteten Lasten in MATLAB/Simscape."
+          "Modellierung kompletter ECU-Eingangsschaltungen in MATLAB/Simscape – einschließlich TVS-Dioden, MOSFETs, Sicherungen, passiven Filtern und PID-Regelung."
         ],
         [
           "Engineering-Tools",
           "MATLAB, Simscape Electrical, parametrische Simulationsskripte und Automotive-Bordnetz-Testprofile."
         ],
         [
-          "Schwerpunkte",
-          "Dämpfung von Eingangsimpedanz-Resonanzen, Reduktion von Lastsprung-Spannungseinbrüchen und Dimensionierung der maximalen Eingangsverlustleistung."
+          "Verifizierte Ergebnisse",
+          "Durch geschlossene PID-Regelung wurde die simulierte Ausregelzeit um geschätzt 90 % reduziert sowie Spannungsabweichung und Welligkeit deutlich gesenkt."
         ]
       ]
     },
@@ -1395,6 +1473,28 @@ const portfolioData = {
         "Muttersprache"
       ]
     ],
-    "certifications": []
+    "certifications": [
+      {
+        "isPublic": true,
+        "title": "Altium Designer",
+        "issuer": "Altium Education",
+        "date": "Abgeschlossen",
+        "credentialUrl": ""
+      },
+      {
+        "isPublic": true,
+        "title": "MATLAB / Simulink",
+        "issuer": "MathWorks",
+        "date": "Abgeschlossen",
+        "credentialUrl": ""
+      },
+      {
+        "isPublic": true,
+        "title": "Python-Programmierung",
+        "issuer": "University of Michigan",
+        "date": "Abgeschlossen",
+        "credentialUrl": ""
+      }
+    ]
   }
 };
