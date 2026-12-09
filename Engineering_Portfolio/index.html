@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hardware and embedded systems engineering portfolio of Hardik Radadiya.">
+  <meta name="theme-color" content="#0B1120">
+  <title>Hardik Radadiya | Hardware & Embedded Systems Engineer</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1120'/%3E%3Cpath d='M18 22h28v20H18zM12 28h6m28 0h6M12 36h6m28 0h6M26 16v6m12-6v6M26 42v6m12-6v6' fill='none' stroke='%2322D3EE' stroke-width='3' stroke-linecap='round'/%3E%3Ctext x='32' y='36' text-anchor='middle' font-family='monospace' font-size='13' font-weight='700' fill='%2334D399'%3EHR%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scroll-circuit" aria-hidden="true"><span class="scroll-circuit__track"></span><span class="scroll-circuit__signal"></span></div>
+  <a class="skip-link" href="#main-content" data-i18n="skipLink">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Hardik Radadiya - home" data-i18n-aria="brandHomeLabel">
+        <span class="brand-mark" aria-hidden="true">HR</span>
+        <span class="brand-name">Hardik Radadiya</span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" data-i18n-aria="menuOpen">
+        <span class="menu-toggle__bar"></span><span class="menu-toggle__bar"></span><span class="menu-toggle__bar"></span>
+        <span class="sr-only" id="menu-toggle-text">Open navigation</span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" data-i18n-aria="primaryNavLabel" aria-label="Primary navigation">
+        <ul id="nav-list"></ul>
+      </nav>
+      <div class="nav-actions">
+        <div class="language-switch" data-i18n-aria="languageLabel" aria-label="Language selection">
+          <button class="lang-btn" type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button class="lang-btn" type="button" data-lang="de" aria-pressed="false">DE</button>
+        </div>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme">
+          <span class="theme-icon theme-icon--sun" aria-hidden="true">Light</span>
+          <span class="theme-icon theme-icon--moon" aria-hidden="true">Dark</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="home" aria-labelledby="hero-name">
+      <canvas class="pcb-canvas" id="pcb-canvas" aria-hidden="true"></canvas>
+      <svg class="hero-circuitry" aria-hidden="true" viewBox="0 0 1200 620" preserveAspectRatio="none">
+        <path class="circuit-line" d="M0 110h210l34 34h190l52-52h260l42 42h190l34-34h188" />
+        <path class="circuit-line" d="M120 520h180l48-48h170l46 46h210l40-40h250l38 38h98" />
+        <path class="circuit-line circuit-line--secondary" d="M740 0v120l-38 38v130l38 38v155l-42 42v97" />
+        <circle class="circuit-node" cx="454" cy="92" r="5" /><circle class="circuit-node" cx="602" cy="520" r="5" /><circle class="circuit-node" cx="740" cy="158" r="5" />
+        <circle class="signal-pulse" r="4"><animateMotion dur="7s" repeatCount="indefinite" path="M0 110h210l34 34h190l52-52h260l42 42h190l34-34h188" /></circle>
+        <circle class="signal-pulse signal-pulse--green" r="4"><animateMotion dur="9s" repeatCount="indefinite" path="M120 520h180l48-48h170l46 46h210l40-40h250l38 38h98" /></circle>
+      </svg>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow" id="hero-kicker"></p>
+          <h1 id="hero-name"></h1>
+          <p class="hero-title" id="hero-title"></p>
+          <p class="hero-introduction" id="hero-introduction"></p>
+          <ul class="specialty-list" id="specialty-list"></ul>
+          <dl class="hero-facts" id="hero-facts"></dl>
+          <div class="hero-actions">
+            <a class="button button--primary" href="#projects" data-i18n="viewProjects">View projects</a>
+            <a class="button button--secondary" href="#cv" data-i18n="viewCv">Curriculum vitae</a>
+            <a class="button button--text" href="#contact" data-i18n="contactMe">Contact me</a>
+          </div>
+          <div class="hero-modules" aria-label="Engineering focus modules">
+            <div class="hero-module"><span class="module-icon">PCB</span><span data-i18n="modulePcb">PCB Design</span></div>
+            <div class="hero-module"><span class="module-icon">MCU</span><span data-i18n="moduleEmbedded">Embedded Systems</span></div>
+            <div class="hero-module"><span class="module-icon">PWR</span><span data-i18n="modulePower">Power Electronics</span></div>
+            <div class="hero-module"><span class="module-icon">V&amp;V</span><span data-i18n="moduleValidation">Hardware Validation</span></div>
+          </div>
+        </div>
+        <aside class="portrait-panel reveal reveal--delay" aria-label="Professional profile" data-i18n-aria="portraitLabel">
+          <div class="portrait-frame">
+            <span class="frame-corner frame-corner--tl" aria-hidden="true"></span><span class="frame-corner frame-corner--br" aria-hidden="true"></span>
+            <span class="frame-label frame-label--top" aria-hidden="true">HR // HW-01</span>
+            <span class="portrait-fallback" id="portrait-fallback" aria-hidden="true">HR</span>
+            <img class="portrait-image" id="profile-image" alt="Portrait of Hardik Radadiya" data-i18n-alt="profilePhotoAlt" hidden>
+            <span class="frame-label frame-label--bottom" aria-hidden="true">AVAILABLE // 02.2027</span>
+          </div>
+          <div class="portrait-caption">
+            <span class="portrait-caption__eyebrow" data-i18n="careerFocus">Engineering focus</span>
+            <strong id="portrait-title"></strong>
+            <span id="portrait-location"></span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section--tinted" id="featured-projects" aria-labelledby="featured-projects-heading" hidden>
+      <div class="container">
+        <div class="section-heading section-heading--wide reveal">
+          <p class="eyebrow" data-i18n="featuredKicker">Selected engineering work</p>
+          <h2 id="featured-projects-heading" data-i18n="featuredTitle">Featured projects</h2>
+          <p data-i18n="featuredIntro">Completed, public project case studies.</p>
+        </div>
+        <div class="project-grid" id="featured-projects-list"></div>
+      </div>
+    </section>
+
+    <section class="career-overview" aria-labelledby="career-overview-title">
+      <div class="container">
+        <div class="section-inline-heading">
+          <p class="eyebrow" data-i18n="careerKicker">Career overview</p>
+          <h2 id="career-overview-title" data-i18n="careerTitle">Selected organisations</h2>
+        </div>
+        <div class="company-overview-grid" id="company-overview"></div>
+      </div>
+    </section>
+
+    <section class="section section--tinted" id="about" aria-labelledby="about-heading">
+      <div class="section-blueprint-art" aria-hidden="true"><span class="blueprint-cross blueprint-cross--one"></span><span class="blueprint-cross blueprint-cross--two"></span><span class="blueprint-dimension">V = I · R</span><svg viewBox="0 0 420 180" preserveAspectRatio="none"><path d="M4 136h60l24-52h66l24 32h70l28-68h94"/><path d="M4 44h92l26 46h74l24-22h92"/><circle cx="88" cy="84" r="4"/><circle cx="248" cy="116" r="4"/></svg></div>
+      <div class="container about-layout">
+        <div class="section-heading reveal">
+          <p class="eyebrow" data-i18n="aboutKicker">Profile</p>
+          <h2 id="about-heading" data-i18n="aboutTitle">Engineering with care and clarity.</h2>
+        </div>
+        <div class="about-content reveal reveal--delay" id="about-content"></div>
+      </div>
+    </section>
+
+    <section class="section" id="experience" aria-labelledby="experience-heading">
+      <div class="timeline-signal" aria-hidden="true"><span></span></div>
+      <div class="container">
+        <div class="section-heading section-heading--wide reveal">
+          <p class="eyebrow" data-i18n="experienceKicker">Professional background</p>
+          <h2 id="experience-heading" data-i18n="experienceTitle">Professional experience</h2>
+          <p data-i18n="experienceIntro">Roles are presented at an appropriate public level. Add approved detail in the portfolio data file.</p>
+        </div>
+        <ol class="experience-timeline" id="experience-list"></ol>
+      </div>
+    </section>
+
+    <section class="section section--tinted" id="skills" aria-labelledby="skills-heading">
+      <div class="skill-network" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="container">
+        <div class="section-heading section-heading--wide reveal">
+          <p class="eyebrow" data-i18n="skillsKicker">Capabilities</p>
+          <h2 id="skills-heading" data-i18n="skillsTitle">Technical skills</h2>
+          <p data-i18n="skillsIntro">Tools and disciplines used across electronics, embedded systems, and validation work.</p>
+        </div>
+        <div class="skill-category-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="project-stage-grid" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-heading section-heading--wide reveal">
+          <p class="eyebrow" data-i18n="projectsKicker">Case studies</p>
+          <h2 id="projects-heading" data-i18n="projectsTitle">Professional projects</h2>
+          <p data-i18n="projectsIntro">Only public, non-confidential project information is shown.</p>
+        </div>
+        <div class="project-filter" id="project-filters" role="group" data-i18n-aria="projectFiltersLabel" aria-label="Project filters"></div>
+        <div class="project-grid" id="professional-projects"></div>
+        <p class="empty-state" id="professional-projects-empty" hidden></p>
+      </div>
+    </section>
+
+    <section class="section" id="thesis" aria-labelledby="thesis-title">
+      <div class="container thesis-layout reveal">
+        <div class="thesis-label" aria-hidden="true"><span>01</span><span>ECU</span></div>
+        <div>
+          <p class="eyebrow" data-i18n="thesisKicker">Master's thesis</p>
+          <h2 id="thesis-title"></h2>
+          <p id="thesis-university"></p>
+          <p class="thesis-introduction" id="thesis-introduction"></p>
+          <ul class="tag-list" id="thesis-technologies"></ul>
+          <details id="thesis-expandable" hidden><summary><span id="thesis-details-label"></span></summary><dl class="thesis-details" id="thesis-details"></dl></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tinted" id="academic-projects" aria-labelledby="academic-heading">
+      <div class="academic-drawing" aria-hidden="true"><span class="drawing-axis drawing-axis--x"></span><span class="drawing-axis drawing-axis--y"></span><span class="drawing-circle"></span><span class="drawing-label">SYS / 027</span></div>
+      <div class="container">
+        <div class="section-heading section-heading--wide reveal">
+          <p class="eyebrow" data-i18n="academicKicker">University work</p>
+          <h2 id="academic-heading" data-i18n="academicTitle">Academic projects</h2>
+          <p data-i18n="academicIntro">Academic case studies are kept distinct from professional work.</p>
+        </div>
+        <div class="project-grid" id="academic-projects-list"></div>
+        <p class="empty-state" id="academic-projects-empty" hidden></p>
+      </div>
+    </section>
+
+    <section class="section section--tinted" id="education" aria-labelledby="education-heading">
+      <div class="container education-layout">
+        <div>
+          <div class="section-heading reveal">
+            <p class="eyebrow" data-i18n="educationKicker">Background</p>
+            <h2 id="education-heading" data-i18n="educationTitle">Education</h2>
+          </div>
+          <div class="credential-list" id="education-list"></div>
+        </div>
+        <div>
+          <div class="section-heading reveal">
+            <p class="eyebrow" data-i18n="certificationsKicker">Professional development</p>
+            <h2 data-i18n="certificationsTitle">Certifications</h2>
+          </div>
+          <div class="credential-list" id="certifications-list"></div>
+          <div class="languages-block">
+            <h2 data-i18n="languagesTitle">Languages</h2>
+            <dl class="credential-card language-list" id="languages-list"></dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="cv" aria-labelledby="cv-heading">
+      <div class="container cv-panel reveal">
+        <div>
+          <p class="eyebrow" data-i18n="cvKicker">Application documents</p>
+          <h2 id="cv-heading" data-i18n="cvTitle">Curriculum vitae</h2>
+          <p data-i18n="cvDescription">Downloads are enabled automatically after a valid PDF is added.</p>
+        </div>
+        <div class="cv-actions" id="cv-actions" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-heading">
+      <svg class="contact-circuit" aria-hidden="true" viewBox="0 0 1200 260" preserveAspectRatio="none"><path d="M0 130h230l30-30h140l38 38h170l34-34h180l36 36h144l34-34h194"/><circle cx="260" cy="100" r="4"/><circle cx="642" cy="104" r="4"/><circle cx="826" cy="140" r="4"/></svg>
+      <div class="container contact-panel reveal">
+        <p class="eyebrow" data-i18n="contactKicker">Contact</p>
+        <h2 id="contact-heading" data-i18n="contactTitle">Open to engineering opportunities in Germany.</h2>
+        <p data-i18n="contactDescription">Available for full-time hardware and embedded systems roles from February 2027.</p>
+        <div class="contact-actions" id="contact-actions"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="current-year"></span> Hardik Radadiya</p>
+      <a href="#top" data-i18n="backToTop">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
