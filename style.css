@@ -650,7 +650,7 @@ h1, h2, h3, h4, .brand-name { font-family: Inter, ui-sans-serif, system-ui, sans
 }
 
 /* ==========================================================================
-   MOBILE & IPHONE SAFARI RESPONSIVE OVERHAUL (v3)
+   MOBILE & DESKTOP-MODE RESPONSIVE OVERHAUL (v4)
    ========================================================================== */
 html {
   overflow-x: hidden;
@@ -660,6 +660,23 @@ html {
 .site-header {
   -webkit-backdrop-filter: blur(14px);
   padding-inline: env(safe-area-inset-left) env(safe-area-inset-right);
+}
+
+/* Fix tall-screen Desktop Mode gap (e.g. 980px width on 9:20 phone screens) */
+.hero {
+  min-height: auto;
+  padding: clamp(3.25rem, 6vw, 5.25rem) 0 clamp(2.75rem, 5vw, 4.25rem);
+}
+
+.hero-grid {
+  grid-template-columns: minmax(0, 1.25fr) minmax(15.5rem, 19.5rem);
+  gap: clamp(1.75rem, 4vw, 3.5rem);
+  align-items: center;
+}
+
+.portrait-panel {
+  justify-self: center;
+  width: min(100%, 19.5rem);
 }
 
 [data-theme="light"] .hero {
@@ -716,15 +733,15 @@ html {
   }
   .hero {
     min-height: auto;
-    padding: 3rem 0 2.5rem;
+    padding: 2.75rem 0 2.5rem;
   }
   .hero-grid {
-    grid-template-columns: minmax(0, 1fr) 14.5rem;
-    gap: 2rem;
+    grid-template-columns: minmax(0, 1fr) 14rem;
+    gap: 1.75rem;
   }
 }
 
-/* Mobile Landscape & Large Phones (<= 768px / 48rem) */
+/* Mobile Normal Mode (<= 768px / 48rem) */
 @media (max-width: 48rem) {
   .container {
     width: min(calc(100% - 2rem), var(--max-width));
@@ -742,14 +759,21 @@ html {
   }
   .hero {
     min-height: auto;
-    padding: 2.25rem 0 2.5rem;
+    padding: 1.75rem 0 2.25rem;
   }
   .hero-grid {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
-    gap: 1.75rem;
+    gap: 1.35rem;
+  }
+  /* Place portrait card at the top on mobile so photo is immediately visible */
+  .portrait-panel {
+    order: -1;
+    justify-self: center;
+    width: min(100%, 15.5rem);
   }
   .hero-copy {
+    order: 1;
     max-width: 100%;
   }
   .hero h1 {
@@ -779,10 +803,6 @@ html {
     max-width: 100%;
     margin-top: 1.5rem;
   }
-  .portrait-panel {
-    justify-self: center;
-    width: min(100%, 17.5rem);
-  }
   .experience-item {
     padding: 0 0 1rem 1.45rem;
   }
@@ -807,7 +827,7 @@ html {
   }
 }
 
-/* iPhone Portrait Screens (<= 544px / 34rem, e.g. iPhone SE 375px, iPhone 14/15/16 390px-430px) */
+/* iPhone / Android Portrait Screens (<= 544px / 34rem) */
 @media (max-width: 34rem) {
   .container {
     width: min(calc(100% - 1.5rem), var(--max-width));
@@ -819,7 +839,13 @@ html {
     text-overflow: ellipsis;
   }
   .hero {
-    padding: 1.85rem 0 2.15rem;
+    padding: 1.4rem 0 2rem;
+  }
+  .portrait-panel {
+    width: min(100%, 14.25rem);
+  }
+  .portrait-caption {
+    padding: 0.65rem 0.8rem;
   }
   .hero h1 {
     font-size: clamp(1.85rem, 8.8vw, 2.35rem);
@@ -828,7 +854,6 @@ html {
     min-height: 4.5rem;
     padding: 0.6rem;
   }
-  /* Stack experience & education headers cleanly so text is never squeezed next to logos */
   .experience-card__header {
     grid-template-columns: minmax(0, 1fr);
     gap: 0.55rem;
@@ -855,7 +880,6 @@ html {
   .credential-card dl {
     grid-template-columns: minmax(0, 1fr);
   }
-  /* Thesis layout stacks cleanly */
   .thesis-layout {
     grid-template-columns: minmax(0, 1fr);
     gap: 0.9rem;
@@ -869,7 +893,6 @@ html {
     gap: 0.6rem;
     padding: 0.4rem 0.65rem;
   }
-  /* Touch-friendly filter chips & full-width CTA buttons */
   .filter-button {
     min-height: 2.4rem;
     padding: 0.42rem 0.72rem;
