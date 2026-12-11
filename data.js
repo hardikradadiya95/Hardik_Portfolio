@@ -347,7 +347,7 @@ const portfolioData = {
           "Designed two 4-/6-layer PCBs for a distributed system of more than 10 electronic boards.",
           "Supported 230 V AC conversion, DC distribution, and Raspberry Pi integration while resolving CAN and power issues.",
           "Tested three prototypes and prepared BOMs, Gerber files, and full manufacturing documentation.",
-          "Contributed to the team's second-place finish at an international Hyperloop competition in Switzerland."
+          "Second place in the Hyperloop competition in Switzerland: PCB development and hardware validation as part of the core team."
         ],
         "contributions": [],
         "technologies": [
@@ -1052,7 +1052,7 @@ const portfolioData = {
           "Entwickelte zwei 4-/6-lagige Leiterplatten für ein verteiltes Gesamtsystem mit über 10 Platinen.",
           "Unterstützte 230-V-AC-Wandlung, DC-Verteilung und Raspberry-Pi-Integration und behob CAN- sowie Versorgungsfehler.",
           "Testete drei Prototypen und erstellte Stücklisten (BOM), Gerberdaten und Fertigungsunterlagen.",
-          "Mitwirkung am zweiten Platz des Teams bei einem internationalen Hyperloop-Wettbewerb in der Schweiz."
+          "Zweiter Platz beim Hyperloop-Wettbewerb in der Schweiz: Leiterplattenentwicklung und Hardwarevalidierung als Mitglied des Kernteams."
         ],
         "contributions": [],
         "technologies": [
