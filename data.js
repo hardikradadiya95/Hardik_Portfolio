@@ -283,7 +283,7 @@ const portfolioData = {
         "summary": "4-layer Altium PCB design, Python test automation (~60% manual effort reduction), and validation across 50+ embedded boards.",
         "responsibilities": [
           "Designed and modified three 4-layer PCBs in Altium Designer across two embedded projects.",
-          "Automated hardware validation workflows in Python, reducing manual testing time by an estimated 60%.",
+          "Automated hardware validation workflows in Python, reducing manual testing time by approximately 60%.",
           "Performed bring-up, debugging, and validation on 50+ boards, resolving GNSS and IMU communication issues.",
           "Developed an automated IMU thermal characterization test bench to support firmware temperature compensation."
         ],
@@ -314,7 +314,7 @@ const portfolioData = {
         "summary": "4- and 6-layer PCB design, 400 A Hall-effect current sensing, compact DC/DC supplies, and STM32 motorsport hardware.",
         "responsibilities": [
           "Designed four 4- and 6-layer Altium PCBs across four hardware projects.",
-          "Contributed to a 400 A Hall-effect current sensor and motorsport cockpit switch panel; three current sensor boards were sold to automakers.",
+          "Developed a 400 A Hall-effect current sensor and cockpit electronics for motorsport applications. Three circuit boards were delivered to customers.",
           "Designed and optimized compact DC/DC power supplies and supported STM32 firmware/hardware integration.",
           "Resolved transient supply-current spikes and tested seven prototypes using oscilloscope and temperature measurements."
         ],
@@ -373,8 +373,9 @@ const portfolioData = {
         "logo": "",
         "summary": "Component-level PCB troubleshooting and repair across 100+ amplifiers, TVs, and switch-mode power supplies.",
         "responsibilities": [
-          "Diagnosed and repaired 100+ electronic devices, including high-power audio amplifiers, TVs, and switch-mode power supplies (SMPS).",
-          "Performed component-level PCB troubleshooting, reducing average repair turnaround time by an estimated 40–50%."
+          "Diagnosed and repaired more than 100 electronic devices, including audio amplifiers, TVs, and switched-mode power supplies (SMPS).",
+          "Performed component-level PCB troubleshooting and rework (soldering/desoldering MOSFETs, ICs, capacitors, and voltage regulators) using multimeters and oscilloscopes.",
+          "Reduced average fault-isolation and repair time by approximately 40–50% through systematic circuit tracing and root-cause documentation."
         ],
         "contributions": [],
         "technologies": [
@@ -398,8 +399,9 @@ const portfolioData = {
         "logo": "",
         "summary": "Service operations and electrical diagnostics across 300+ two-wheelers.",
         "responsibilities": [
-          "Coordinated service workflows and electrical fault repairs for 300+ two-wheelers.",
-          "Managed technicians, repair schedules, spare parts inventory, and technical customer support."
+          "Diagnosed and resolved electrical, charging, ignition, and wiring-harness faults across more than 300 two-wheelers using multimeters and circuit schematics.",
+          "Tested and replaced defective voltage regulators, stators, starter relays, batteries, and sensor assemblies to restore reliable vehicle operation.",
+          "Supervised technicians, spare-parts inventory, quality inspections, and technical customer support to ensure on-time workshop delivery."
         ],
         "contributions": [],
         "technologies": [
@@ -750,18 +752,18 @@ const portfolioData = {
         "websiteKey": "gujaratTechnologicalUniversity",
         "degree": "B.E. Automotive Engineering",
         "university": "Gujarat Technological University",
-        "location": "Gujarat, India",
+        "location": "Ahmedabad, India",
         "dates": "2013 – 2017"
       }
     ],
     "languages": [
       [
         "English",
-        "Fluent (C1)"
+        "C2 (Fluent)"
       ],
       [
         "German",
-        "Intermediate (B1)"
+        "B1 (Intermediate)"
       ],
       [
         "Gujarati",
@@ -986,7 +988,7 @@ const portfolioData = {
         "summary": "4-lagiges Altium-PCB-Design, Python-Testautomatisierung (~60 % Zeitersparnis) und Validierung von über 50 Embedded-Platinen.",
         "responsibilities": [
           "Entwickelte und überarbeitete drei 4-lagige Leiterplatten mit Altium Designer in zwei Embedded-Projekten.",
-          "Automatisierte Hardware-Tests mit Python und reduzierte den manuellen Testaufwand um geschätzt 60 %.",
+          "Automatisierte Hardware-Tests mit Python und reduzierte den manuellen Testaufwand um rund 60 %.",
           "Führte Inbetriebnahme, Fehlersuche und Validierung an über 50 Platinen durch und behob GNSS- und IMU-Kommunikationsfehler.",
           "Entwickelte einen automatisierten Prüfstand zur Analyse der IMU-Temperaturdrift als Grundlage für die Firmwarekompensation."
         ],
@@ -1017,7 +1019,7 @@ const portfolioData = {
         "summary": "4- und 6-lagiges PCB-Design, 400-A-Hall-Stromsensorik, kompakte DC/DC-Wandler und STM32-Motorsport-Hardware.",
         "responsibilities": [
           "Entwickelte vier 4- und 6-lagige Leiterplatten mit Altium Designer in vier Hardwareprojekten.",
-          "Wirkte an einem 400-A-Hall-Stromsensor und einer Motorsport-Bedieneinheit mit; drei Stromsensorplatinen wurden an Automobilhersteller verkauft.",
+          "Entwickelte einen 400-A-Stromsensor auf Hall-Effekt-Basis sowie Cockpitelektronik für Motorsportanwendungen. Drei Leiterplatten wurden an Kunden ausgeliefert.",
           "Entwickelte und optimierte kompakte DC/DC-Stromversorgungen und unterstützte die STM32-Integration.",
           "Behob transiente Stromspitzen und testete sieben Prototypen mit Oszilloskop und Temperaturmessungen."
         ],
@@ -1076,8 +1078,9 @@ const portfolioData = {
         "logo": "",
         "summary": "Platinenfehleranalyse und Reparatur von über 100 Verstärkern, Fernsehern und Schaltnetzteilen.",
         "responsibilities": [
-          "Diagnostizierte und reparierte über 100 Geräte, darunter Hochleistungsverstärker, Fernseher und Schaltnetzteile (SMPS).",
-          "Analysierte Platinenfehler auf Bauteilebene und reduzierte die Reparaturzeit um geschätzt 40–50 %."
+          "Diagnostizierte und reparierte über 100 elektronische Geräte, darunter Audioverstärker, Fernseher und Schaltnetzteile (SMPS).",
+          "Führte Bauteil-Fehlersuche und Rework auf Leiterplattenebene (Löten/Entlöten von MOSFETs, ICs, Kondensatoren und Spannungsreglern) mit Multimeter und Oszilloskop durch.",
+          "Verkürzte die durchschnittliche Fehlerlokalisierungs- und Reparaturzeit durch systematische Schaltungsanalyse und Ursachen-Dokumentation um rund 40–50 %."
         ],
         "contributions": [],
         "technologies": [
@@ -1101,8 +1104,9 @@ const portfolioData = {
         "logo": "",
         "summary": "Servicekoordination und elektrische Fehlersuche an über 300 Zweirädern.",
         "responsibilities": [
-          "Koordinierte Serviceabläufe und elektrische Reparaturen an über 300 Zweirädern.",
-          "Steuerte Techniker, Reparaturabläufe, Ersatzteile und die technische Kundenbetreuung."
+          "Diagnostizierte und behob Fehler in Elektrik, Ladesystem, Zündung und Kabelbäumen an über 300 Zweirädern mithilfe von Multimetern und Schaltplänen.",
+          "Prüfte und ersetzte defekte Spannungsregler, Lichtmaschinen, Starterrelais, Batterien und Sensoren zur Sicherstellung der Betriebssicherheit.",
+          "Koordinierte Techniker, Ersatzteilbestand, Qualitätsprüfungen und technische Kundenbetreuung für eine termingerechte Auftragsabwicklung."
         ],
         "contributions": [],
         "technologies": [
@@ -1453,18 +1457,18 @@ const portfolioData = {
         "websiteKey": "gujaratTechnologicalUniversity",
         "degree": "B.E. Fahrzeugtechnik",
         "university": "Gujarat Technological University",
-        "location": "Gujarat, Indien",
+        "location": "Ahmedabad, Indien",
         "dates": "2013 – 2017"
       }
     ],
     "languages": [
       [
         "Englisch",
-        "Fließend (C1)"
+        "C2 (Fließend)"
       ],
       [
         "Deutsch",
-        "Mittelstufe (B1)"
+        "B1 (Mittelstufe)"
       ],
       [
         "Gujarati",
