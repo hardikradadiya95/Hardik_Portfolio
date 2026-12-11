@@ -282,10 +282,11 @@ const portfolioData = {
         "logo": "",
         "summary": "4-layer Altium PCB design, Python test automation (~60% manual effort reduction), and validation across 50+ embedded boards.",
         "responsibilities": [
-          "Designed and modified three 4-layer PCBs in Altium Designer across two embedded projects.",
-          "Automated hardware validation workflows in Python, reducing manual testing time by approximately 60%.",
-          "Performed bring-up, debugging, and validation on 50+ boards, resolving GNSS and IMU communication issues.",
-          "Developed an automated IMU thermal characterization test bench to support firmware temperature compensation."
+          "Modified three 4-layer PCBs using Altium Designer across two embedded hardware projects.",
+          "Developed Python-based test automation, reducing manual testing time by approximately 60%.",
+          "Performed hardware bring-up, functional testing and prototype validation, with more than 50 boards tested to date.",
+          "Diagnosed and resolved GNSS and IMU communication issues.",
+          "Developed an automated IMU thermal characterization test bench supporting firmware compensation."
         ],
         "contributions": [],
         "technologies": [
@@ -987,10 +988,11 @@ const portfolioData = {
         "logo": "",
         "summary": "4-lagiges Altium-PCB-Design, Python-Testautomatisierung (~60 % Zeitersparnis) und Validierung von über 50 Embedded-Platinen.",
         "responsibilities": [
-          "Entwickelte und überarbeitete drei 4-lagige Leiterplatten mit Altium Designer in zwei Embedded-Projekten.",
-          "Automatisierte Hardware-Tests mit Python und reduzierte den manuellen Testaufwand um rund 60 %.",
-          "Führte Inbetriebnahme, Fehlersuche und Validierung an über 50 Platinen durch und behob GNSS- und IMU-Kommunikationsfehler.",
-          "Entwickelte einen automatisierten Prüfstand zur Analyse der IMU-Temperaturdrift als Grundlage für die Firmwarekompensation."
+          "Überarbeitung von drei 4-lagigen Leiterplatten mit Altium Designer in zwei Embedded-Hardwareprojekten.",
+          "Entwicklung einer Python-basierten Testautomatisierung zur Reduzierung des manuellen Testaufwands um rund 60 %.",
+          "Hardware-Inbetriebnahme, Funktionsprüfung und Prototypenvalidierung. Bisher über 50 Platinen getestet.",
+          "Analyse und Behebung von GNSS- und IMU-Kommunikationsfehlern.",
+          "Entwicklung eines automatisierten Prüfstands zur thermischen Charakterisierung von IMUs als Grundlage für die Firmwarekompensation."
         ],
         "contributions": [],
         "technologies": [
